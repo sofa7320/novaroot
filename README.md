@@ -31,6 +31,8 @@
 
 [CVE-2026-99490-for-nova6](https://github.com/sofa7320/CVE-2026-99490-for-nova6) 适用于nova6 4G的CVE-2026-99490提权链路
 
+[CVE-2026-143204-for-nova6](https://github.com/sofa7320/CVE-2026-143204-for-nova6) 适用于nova6 4G的CVE-2026-143204提权链路
+
 [CVE-2026-145930-for-nova6](https://github.com/sofa7320/CVE-2026-145930-for-nova6) 适用于nova6 4G的CVE-2026-145930提权链路
 
 > [!IMPORTANT]
