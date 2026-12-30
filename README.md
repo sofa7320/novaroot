@@ -12,6 +12,7 @@
 | CVE-2026-98260 | novaroot 1.0.0 | 已完成WLZ-AL10适配 | 4.2.0.121(C00E121R4P3) |
 | CVE-2026-99490 | novaroot 1.2.0 | 已完成WLZ-AL10适配 | 4.2.0.121(C00E121R4P3) |
 | CVE-2026-145930 | novaroot 1.2.0 | 已完成WLZ-AL10适配 | 4.2.0.121(C00E121R4P3) |
+| CVE-2026-143204 | novaroot 1.2.0 | 已完成WLZ-AL10适配 | 4.2.0.121(C00E121R4P3) |
 
 > [!IMPORTANT]
 > 本软件仅支持nova6 4G HarmonyOS 4.2.0.121。
